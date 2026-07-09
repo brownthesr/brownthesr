@@ -6,7 +6,7 @@ Building controllable generative systems through dynamics, geometry, and learnin
 
 - 🌐 **Portfolio** → [brownthesr.github.io](https://brownthesr.github.io)
 - 📄 **Google Scholar** → [Drake Brown](https://scholar.google.com/citations?user=BEqMd74AAAAJ&hl=en)
-- ✉️ **Email** → drakebenbrown@gmail.com
+- ✉️ **Email** → u1221123@umail.utah.edu
 
 ## Selected work
 
